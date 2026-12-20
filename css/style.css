@@ -3,6 +3,14 @@
    Design fidèle aux visuels "FOND", "FOND et assets" et "Vue finale"
    ========================================================================== */
 
+@font-face {
+  font-family: 'Cedarville Cursive';
+  src: url('../assets/fonts/CedarvilleCursive-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* Palette exacte extraite des visuels BIZI */
   --honey-gold: #eba800;
@@ -23,7 +31,7 @@
 
   /* Typographie */
   --font-display: 'Fraunces', Georgia, serif;
-  --font-script: 'Caveat', cursive;
+  --font-script: 'Cedarville Cursive', cursive;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* Dimensions du shell organique */
@@ -123,10 +131,11 @@ a {
   top: 0;
   left: 0;
   z-index: 8;
+  width: min(550px, 37.5vw);
   display: flex;
   align-items: flex-start;
-  gap: 18px;
-  padding: 10px 16px 0 18px;
+  gap: 12px;
+  padding: 10px 24px 0 18px;
 }
 
 .partial-logo-btn {
@@ -162,54 +171,41 @@ a {
 
 .partial-logo-caption {
   font-family: var(--font-script);
-  font-size: 0.94rem;
-  font-weight: 700;
-  line-height: 1;
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.05;
   color: var(--brown-deep);
   margin-top: 2px;
   white-space: nowrap;
 }
 
 .header-tagline-zone {
-  padding-top: 10px;
+  flex: 1;
+  padding-top: 30px;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 5px;
   color: var(--brown-deep);
-  max-width: 285px;
 }
 
-.tagline-line {
-  font-family: var(--font-body);
-  font-size: 0.85rem;
-  font-weight: 600;
-  line-height: 1.32;
-  letter-spacing: 0.01em;
-  color: #4c2305;
-}
-
-.tagline-line--sub {
-  font-weight: 500;
-  opacity: 0.9;
-}
-
-.tagline-info-link {
-  display: inline-flex;
-  align-items: center;
-  margin-top: 2px;
-  padding: 2px 0;
-  color: #fff8de;
-  text-shadow: 0 1px 2px rgba(96, 44, 0, 0.28);
-  font-size: 0.86rem;
+.tagline-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
   font-weight: 700;
-  letter-spacing: 0.015em;
-  width: fit-content;
-  transition: transform 0.25s var(--ease-spring), color 0.2s ease;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #4a2104;
+  line-height: 1.2;
 }
 
-.tagline-info-link:hover {
-  transform: translateX(3px);
-  color: #ffffff;
+.tagline-address {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #6b3309;
+  line-height: 1.3;
 }
 
 /* --- Zone Haut-Centre (Logo Complet BIZI — reste en arrière-plan au scroll) --- */
@@ -279,7 +275,7 @@ a {
   user-select: none;
 }
 
-/* Manche + boule du bout en une seule pièce continue passant DERRIÈRE les 4 anneaux */
+/* Manche + boule du bout en une seule pièce plate passant DERRIÈRE les 4 anneaux */
 .dipper-shaft-svg {
   position: absolute;
   left: 0;
@@ -290,10 +286,9 @@ a {
   height: 36px;
   z-index: 1;
   pointer-events: none;
-  filter: drop-shadow(0 4px 8px rgba(42, 16, 2, 0.36));
 }
 
-/* Les 4 anneaux interactifs enfilés devant le manche */
+/* Les 4 anneaux interactifs enfilés devant le manche — même couleur plate unifiée, sans ombre individuelle */
 .dipper-rings {
   display: flex;
   align-items: center;
@@ -311,32 +306,28 @@ a {
   justify-content: center;
   gap: 3px;
   border-radius: 999px;
-  background: linear-gradient(160deg, #ffca2d 0%, var(--honey-gold) 58%, #cd8900 100%);
+  background: var(--honey-gold);
   color: var(--brown-deep);
-  box-shadow:
-    0 5px 14px rgba(45, 17, 2, 0.38),
-    inset 0 2px 3px rgba(255, 248, 210, 0.5);
+  box-shadow: none;
   transition:
     width 0.42s var(--ease-spring),
     height 0.42s var(--ease-spring),
-    transform 0.42s var(--ease-spring),
-    background 0.3s ease,
-    box-shadow 0.3s ease,
-    opacity 0.3s ease;
+    background 0.25s ease,
+    opacity 0.25s ease;
   overflow: visible;
 }
 
-/* Proportions au repos : identiques à la cuillère de "FOND et assets.jpeg" */
+/* Proportions au repos : identiques à la cuillère plate de "FOND et assets.jpeg" */
 .dipper-ring[data-ring="1"] { width: 22px; height: 48px; }
 .dipper-ring[data-ring="2"] { width: 26px; height: 64px; }
 .dipper-ring[data-ring="3"] { width: 26px; height: 64px; }
 .dipper-ring[data-ring="4"] { width: 22px; height: 48px; }
 
-/* Petite icône abeille/miel dans chaque anneau */
+/* Petite icône discrète dans chaque anneau */
 .dipper-ring-icon {
-  width: 15px;
-  height: 15px;
-  opacity: 0.72;
+  width: 14px;
+  height: 14px;
+  opacity: 0.48;
   transition: width 0.35s var(--ease-spring), height 0.35s var(--ease-spring), opacity 0.25s ease;
   flex-shrink: 0;
 }
@@ -364,13 +355,12 @@ a {
   border-radius: 999px;
   background: var(--brown-deep);
   color: #ffe488;
-  border: 2px solid #f8be1d;
+  border: 2px solid var(--honey-gold);
   font-size: 0.68rem;
   font-weight: 800;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 3px 8px rgba(42, 16, 2, 0.4);
   transition: transform 0.3s var(--ease-spring);
   z-index: 5;
 }
@@ -395,38 +385,31 @@ a {
   transition: transform 0.35s var(--ease-spring), opacity 0.25s ease;
 }
 
-/* ÉTAT ACTIF : l'anneau survolé S'AGRANDIT et les autres RAPETISSENT */
+/* ÉTAT ACTIF : l'anneau survolé S'AGRANDIT et les autres RAPETISSENT, toujours en forme unifiée plate sans ombre */
 .dipper-rings.has-active .dipper-ring {
-  width: 14px;
+  width: 15px;
   height: 36px;
-  opacity: 0.68;
-  filter: saturate(0.85);
+  background: var(--honey-gold);
 }
 
 .dipper-rings.has-active .dipper-ring .dipper-ring-icon {
-  width: 9px;
-  height: 9px;
-  opacity: 0.35;
+  width: 8px;
+  height: 8px;
+  opacity: 0.2;
 }
 
 .dipper-rings.has-active .dipper-ring.is-active {
   width: 62px;
-  height: 82px;
-  opacity: 1;
-  filter: saturate(1.1);
-  background: linear-gradient(155deg, #ffe066 0%, #f8b710 52%, #de9300 100%);
-  box-shadow:
-    0 10px 26px rgba(38, 14, 0, 0.45),
-    0 0 0 3px rgba(255, 232, 138, 0.55),
-    inset 0 2px 5px rgba(255, 252, 232, 0.7);
-  transform: translateY(-2px);
+  height: 80px;
+  background: #f5b60c;
+  box-shadow: none;
   z-index: 3;
 }
 
 .dipper-rings.has-active .dipper-ring.is-active .dipper-ring-icon {
-  width: 24px;
-  height: 24px;
-  opacity: 1;
+  width: 22px;
+  height: 22px;
+  opacity: 0.95;
 }
 
 .dipper-rings.has-active .dipper-ring.is-active .dipper-ring-label {
@@ -436,12 +419,12 @@ a {
 }
 
 .dipper-rings.has-active .dipper-ring:not(.is-active) .dipper-drip {
-  opacity: 0.45;
-  transform: translateX(-50%) scale(0.75);
+  opacity: 0.85;
+  transform: translateX(-50%) scale(0.8);
 }
 
 .dipper-rings.has-active .dipper-ring.is-active .dipper-drip {
-  transform: translateX(-50%) translateY(3px) scale(1.1);
+  transform: translateX(-50%) translateY(2px) scale(1.05);
 }
 
 /* Petit indice discret sous la cuillère au repos */
@@ -774,12 +757,13 @@ a {
 }
 
 .card-subtitle-brown {
-  margin: 8px auto 0;
+  margin: 10px auto 0;
   font-family: var(--font-script);
   font-size: 1.48rem;
-  font-weight: 600;
+  font-weight: 400;
+  line-height: 1.35;
   color: var(--brown-ink);
-  max-width: 560px;
+  max-width: 620px;
 }
 
 .cream-divider {
@@ -941,8 +925,8 @@ a {
 
 .jar-price {
   font-family: var(--font-script);
-  font-size: 1.55rem;
-  font-weight: 700;
+  font-size: 1.45rem;
+  font-weight: 400;
   color: var(--brown-ink);
   white-space: nowrap;
   flex-shrink: 0;
@@ -1334,10 +1318,10 @@ a {
 
 .product-card-price {
   font-family: var(--font-script);
-  font-size: 1.6rem;
-  font-weight: 700;
+  font-size: 1.5rem;
+  font-weight: 400;
   color: var(--brown-ink);
-  line-height: 1;
+  line-height: 1.1;
 }
 
 .product-card-weight {
@@ -2371,7 +2355,15 @@ a {
    RESPONSIVE (Tablette & Mobile)
    ========================================================================== */
 @media (max-width: 1120px) {
-  :root {
+  @font-face {
+  font-family: 'Cedarville Cursive';
+  src: url('../assets/fonts/CedarvilleCursive-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
     --sidebar-w: 218px;
   }
   .honey-dipper {

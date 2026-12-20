@@ -1486,11 +1486,6 @@
     document.getElementById('partial-logo-home').addEventListener('click', () => navigateTo('boutique'));
     document.getElementById('full-logo-home').addEventListener('click', () => navigateTo('boutique'));
 
-    const visitBtn = document.getElementById('tagline-visit-btn');
-    if (visitBtn) {
-      visitBtn.addEventListener('click', () => navigateTo('coffrets'));
-    }
-
     const mobileBtn = document.getElementById('mobile-menu-btn');
     mobileBtn.addEventListener('click', () => {
       const nav = document.getElementById('sidebar-nav');

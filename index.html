@@ -12,7 +12,7 @@
   <!-- Typographie chaleureuse & artisanale -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./css/style.css">
 </head>
@@ -78,11 +78,8 @@
       </button>
 
       <div class="header-tagline-zone">
-        <span class="tagline-line">Miels de Provence, extraits à froid</span>
-        <span class="tagline-line tagline-line--sub">Récolte familiale • 180 ruches vivantes</span>
-        <button type="button" class="tagline-info-link" id="tagline-visit-btn">
-          <span>Livraison offerte dès 45 €</span>
-        </button>
+        <span class="tagline-title">MIELS DE PROVENCE</span>
+        <span class="tagline-address">Chemin des Lavandes, 04210 Valensole</span>
       </div>
     </div>
 
@@ -107,16 +104,8 @@
     <div class="header-right">
       <div class="dipper-widget" id="dipper-widget">
         <div class="honey-dipper" role="toolbar" aria-label="Menu interactif cuillère à miel : Carte, Contacts et FAQ, Espace Profil et Panier">
-          <!-- Corps unifié de la cuillère : boule du bout + manche continu passant DERRIÈRE les 4 anneaux -->
+          <!-- Corps unifié de la cuillère : boule du bout + manche continu passant DERRIÈRE les 4 anneaux, en une seule couleur plate -->
           <svg class="dipper-shaft-svg" viewBox="0 0 260 40" preserveAspectRatio="none" aria-hidden="true">
-            <defs>
-              <linearGradient id="dipperWoodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stop-color="#ffd03b"/>
-                <stop offset="52%" stop-color="#eba800"/>
-                <stop offset="100%" stop-color="#c98400"/>
-              </linearGradient>
-            </defs>
-            <!-- Silhouette unique : pommeau rond fondu en douceur dans le manche qui traverse jusqu'au bout derrière les anneaux -->
             <path
               d="M 16 7
                  C 22.5 7, 27 11.2, 32 14
@@ -127,15 +116,7 @@
                  C 27 28.8, 22.5 33, 16 33
                  C 8.5 33, 3 27.2, 3 20
                  C 3 12.8, 8.5 7, 16 7 Z"
-              fill="url(#dipperWoodGrad)"
-            />
-            <!-- Reflet doux sur le dessus du manche unifié -->
-            <path
-              d="M 15 11.5 C 21 11.5, 25 14.2, 32 16 L 250 16"
-              fill="none"
-              stroke="rgba(255, 248, 212, 0.48)"
-              stroke-width="2"
-              stroke-linecap="round"
+              fill="#EBA800"
             />
           </svg>
 
@@ -167,7 +148,6 @@
               <span class="dipper-ring-label">Profil</span>
               <svg class="dipper-drip" viewBox="0 0 14 26" aria-hidden="true">
                 <path d="M5 0 C5 8, 2 14, 2 19 C2 22.8, 4.3 25, 7 25 C9.7 25, 12 22.8, 12 19 C12 14, 9 8, 9 0 Z" fill="#EBA800"/>
-                <circle cx="5.6" cy="18.5" r="1.4" fill="#FFE680" opacity="0.7"/>
               </svg>
             </button>
 
