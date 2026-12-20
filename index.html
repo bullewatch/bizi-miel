@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIZI — Maison Apicole Artisanale | Miels de Haute-Provence</title>
+  <meta name="description" content="Découvrez les miels artisanaux BIZI, récoltés à froid en Haute-Provence. Lavande fine, acacia doré, garrigue, châtaignier, coffrets dégustation et parrainage de ruches.">
+
+  <!-- Favicon personnalisé : Symbole Abeille & Alvéole BIZI -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 56,18 56,46 32,60 8,46 8,18' fill='%23EBA800' stroke='%23462006' stroke-width='3'/%3E%3Cellipse cx='32' cy='36' rx='10' ry='13' fill='%23FFF8E3' stroke='%23462006' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='21' r='5.5' fill='%23462006'/%3E%3Cpath d='M23 33 Q32 36 41 33 M23 39 Q32 42 41 39' stroke='%23462006' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+
+  <!-- Typographie chaleureuse & artisanale -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       VAGUE ORGANIQUE DE MIEL DORÉ (Fidèle à "FOND et assets.jpeg")
+       ======================================================================== -->
+  <div class="honey-shell-bg" aria-hidden="true">
+    <svg class="honey-wave-svg" viewBox="0 0 1600 1131" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="honeyWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f3b308"/>
+          <stop offset="55%" stop-color="#eba800"/>
+          <stop offset="100%" stop-color="#e39d00"/>
+        </linearGradient>
+      </defs>
+      <path
+        d="M 0 0
+           L 634 0
+           C 608 32, 594 76, 608 118
+           C 626 156, 636 174, 598 206
+           C 548 244, 476 244, 412 206
+           C 350 170, 294 188, 232 152
+           C 178 144, 102 184, 98 244
+           C 94 294, 134 328, 198 318
+           C 234 298, 250 288, 268 352
+           C 288 456, 302 586, 298 708
+           C 294 844, 290 960, 282 1046
+           C 276 1094, 266 1118, 258 1131
+           L 0 1131
+           Z"
+        fill="url(#honeyWaveGrad)"
+      />
+    </svg>
+  </div>
+
+  <!-- ========================================================================
+       EN-TÊTE FIXE : Logo Partiel + Accroche | Logo Complet BIZI | Cuillère Interactive
+       ======================================================================== -->
+  <header class="site-header">
+
+    <!-- Haut-Gauche : Logo Partiel (non rogné) + 3 lignes de texte (vagues) -->
+    <div class="header-left">
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Ouvrir le menu de navigation">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <button type="button" class="partial-logo-btn" id="partial-logo-home" title="Retour à l’accueil BIZI" aria-label="BIZI — Accueil">
+        <!-- Exact Logo partiel.svg avec viewBox complet (x:13..265, y:77..413) -->
+        <svg class="partial-logo-svg" viewBox="4 66 272 358" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo partiel BIZI">
+          <g transform="translate(0,427) scale(0.1,-0.1)">
+            <path d="M910 3475 c-97 -33 -474 -221 -565 -283 -109 -74 -161 -159 -184 -302 -19 -116 -35 -597 -24 -712 9 -97 14 -114 45 -165 41 -67 120 -135 233 -200 170 -99 367 -227 404 -263 21 -20 41 -50 44 -66 3 -16 -1 -80 -9 -142 -21 -175 -37 -468 -30 -567 12 -161 47 -207 271 -350 129 -82 412 -229 512 -265 58 -21 68 -22 125 -10 195 38 464 185 642 351 181 170 277 373 278 590 1 221 -89 393 -273 529 l-79 57 101 99 c137 134 159 179 159 325 0 192 -32 294 -120 381 -64 63 -117 85 -280 114 -119 22 -634 31 -670 12 -35 -19 -35 -49 0 -153 51 -151 53 -192 43 -980 -5 -396 -7 -725 -5 -732 7 -22 69 -34 180 -36 82 -2 113 2 126 12 16 13 17 40 14 310 -4 352 -8 337 109 406 43 25 87 45 98 45 42 0 155 -145 218 -278 29 -60 32 -77 32 -157 0 -80 -4 -97 -31 -155 -81 -169 -325 -374 -519 -436 -101 -32 -128 -28 -254 35 -318 161 -378 214 -402 354 -14 86 -6 374 15 513 21 140 41 164 201 244 l90 45 7 50 c3 28 7 87 7 131 1 65 -2 83 -14 88 -9 3 -84 -28 -169 -70 -194 -95 -214 -98 -309 -50 -148 74 -474 321 -497 376 -10 23 -10 91 -1 307 18 438 14 419 102 496 96 84 419 247 524 264 55 9 152 -45 481 -265 164 -109 309 -205 321 -211 12 -6 67 -11 122 -11 55 0 151 -7 212 -16 118 -16 145 -11 118 22 -42 51 -465 371 -624 471 -409 258 -580 312 -775 248z m1239 -1171 l54 -55 -5 -132 c-3 -99 -9 -141 -22 -169 -36 -75 -264 -267 -323 -272 -17 -1 -18 10 -16 139 2 135 17 401 29 497 l6 47 76 4 c129 5 141 2 201 -59z"/>
+          </g>
+        </svg>
+
+        <!-- Petite mention placée proprement SOUS le logo, sans jamais le chevaucher -->
+        <span class="partial-logo-caption">Maison Apicole</span>
+      </button>
+
+      <div class="header-tagline-zone">
+        <span class="tagline-line">Miels de Provence, extraits à froid</span>
+        <span class="tagline-line tagline-line--sub">Récolte familiale • 180 ruches vivantes</span>
+        <button type="button" class="tagline-info-link" id="tagline-visit-btn">
+          <span>Livraison offerte dès 45 €</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Haut-Centre : Exact Logo complet.svg BIZI en jaune doré (non rogné) -->
+    <div class="header-center">
+      <button type="button" class="full-logo-btn" id="full-logo-home" title="BIZI — Retour à la boutique" aria-label="Logo complet BIZI">
+        <svg class="full-logo-svg" viewBox="440 320 644 484" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BIZI">
+          <g transform="translate(0,1131) scale(0.1,-0.1)">
+            <path d="M8345 7986 c-68 -33 -113 -76 -181 -171 -66 -93 -123 -209 -154 -315 -13 -41 -26 -79 -30 -84 -5 -4 -41 -4 -82 2 -42 5 -96 6 -128 1 -30 -5 -75 -11 -100 -15 l-45 -6 -58 119 c-139 288 -254 431 -372 464 -62 18 -148 13 -193 -10 -70 -36 -89 -131 -42 -209 27 -44 54 -58 149 -77 153 -30 220 -101 256 -273 19 -91 8 -120 -68 -181 -97 -77 -144 -132 -161 -192 -32 -106 -16 -173 62 -252 64 -67 154 -129 248 -174 l79 -38 205 1 c281 0 294 4 552 171 128 83 161 139 139 239 -18 81 -67 155 -194 298 l-59 65 17 58 c22 77 48 126 92 174 46 51 92 74 192 98 92 21 124 39 151 84 50 82 8 177 -100 226 -60 27 -114 26 -175 -3z"/>
+            <path d="M5385 7699 c-163 -55 -581 -269 -695 -356 -81 -62 -139 -177 -159 -313 -17 -123 -34 -512 -30 -715 4 -185 5 -192 32 -247 60 -122 120 -171 472 -383 200 -120 293 -188 319 -234 19 -34 19 -37 3 -190 -48 -431 -48 -732 0 -825 49 -94 273 -248 610 -418 242 -122 302 -143 377 -134 183 24 498 186 711 366 231 194 365 459 365 720 0 257 -114 468 -332 617 -37 26 -68 50 -68 53 0 4 52 56 115 117 95 91 120 121 147 179 32 68 33 71 31 204 -2 209 -45 344 -139 430 -71 65 -144 93 -329 127 -103 18 -717 30 -757 14 -44 -17 -45 -49 -4 -174 66 -206 68 -244 50 -1317 -6 -349 -7 -643 -2 -652 13 -28 70 -39 206 -41 101 -2 133 1 147 13 16 13 17 35 10 330 -8 337 -4 383 38 428 28 30 144 100 188 112 32 9 35 8 82 -43 60 -63 149 -196 183 -273 93 -211 26 -407 -213 -619 -208 -186 -424 -287 -543 -256 -56 15 -364 178 -447 237 -121 86 -144 138 -151 346 -5 150 10 421 29 525 6 32 20 73 32 91 28 42 149 123 228 152 40 15 63 30 68 44 10 27 22 262 14 281 -10 28 -53 15 -204 -60 -82 -42 -174 -82 -202 -89 -86 -22 -131 -3 -367 160 -149 103 -277 203 -330 259 l-35 36 2 167 c1 92 6 271 11 397 10 258 16 280 89 346 129 117 500 304 626 315 74 7 136 -26 487 -261 162 -110 330 -220 372 -245 l77 -47 108 0 c59 0 170 -9 246 -18 102 -14 140 -16 149 -7 16 16 4 28 -157 157 -369 296 -689 507 -973 642 -189 90 -330 105 -487 52z m1427 -1337 l61 -63 -5 -153 c-6 -190 -15 -213 -132 -323 -96 -91 -241 -193 -275 -193 -20 0 -6 415 24 727 l6 62 47 4 c26 2 84 4 130 3 l83 -1 61 -63z"/>
+            <path d="M9800 7586 c-109 -32 -476 -214 -605 -301 -27 -18 -99 -63 -160 -101 -207 -127 -394 -255 -424 -290 -27 -30 -29 -38 -20 -56 11 -20 16 -21 193 -15 202 6 293 19 348 47 21 11 86 56 144 100 203 153 412 267 530 290 80 16 132 1 310 -86 149 -72 241 -135 273 -187 28 -45 47 -143 56 -277 8 -130 -10 -485 -27 -542 -16 -56 -77 -115 -168 -162 -44 -23 -74 -46 -80 -61 -9 -24 4 -256 16 -290 7 -19 23 -35 35 -35 11 0 176 115 247 173 79 64 161 157 191 215 56 110 75 285 76 692 0 397 -1 401 -180 549 -119 100 -351 247 -490 313 -57 27 -84 33 -145 35 -41 1 -95 -4 -120 -11z"/>
+            <path d="M9783 6979 c-34 -4 -72 -13 -84 -19 -23 -13 -23 -24 1 -130 22 -99 28 -451 20 -1105 -11 -831 -31 -1173 -81 -1406 -33 -149 -33 -146 -14 -152 33 -13 183 83 279 180 68 67 130 187 151 288 32 162 37 307 30 1000 -7 646 0 987 24 1240 11 118 14 115 -136 114 -70 -1 -156 -5 -190 -10z"/>
+            <path d="M9359 6815 c-220 -113 -381 -140 -651 -106 -126 16 -208 11 -269 -17 -84 -38 -146 -123 -168 -232 -13 -63 -31 -299 -26 -327 2 -10 6 -30 10 -45 7 -35 42 -68 71 -68 34 0 62 36 84 110 65 218 180 281 563 304 l97 6 -29 -52 c-146 -265 -489 -939 -577 -1133 -286 -632 -379 -894 -353 -989 17 -61 42 -65 151 -25 86 32 101 34 208 33 138 0 195 -14 372 -89 171 -73 228 -88 319 -88 137 1 249 73 312 203 96 200 95 585 -2 585 -26 0 -26 0 -70 -98 -41 -91 -122 -176 -203 -212 -81 -36 -186 -43 -328 -20 -58 9 -142 19 -188 22 -81 5 -83 6 -78 29 5 19 152 339 402 871 95 204 320 716 389 888 89 220 105 279 105 379 0 63 -4 80 -20 96 -11 11 -23 20 -27 20 -5 0 -47 -20 -94 -45z"/>
+            <path d="M7610 6391 l-25 -7 -2 -914 c-2 -503 1 -1012 5 -1130 l7 -215 173 -3 172 -2 0 42 c0 24 7 453 15 953 8 501 15 994 15 1098 l0 187 -167 -1 c-93 -1 -179 -4 -193 -8z"/>
+            <path d="M7138 4117 c-82 -47 -128 -87 -128 -113 0 -29 117 -158 326 -356 258 -246 318 -284 437 -276 78 5 142 35 257 122 131 98 262 227 375 368 134 168 161 206 149 218 -6 6 -72 7 -169 3 l-160 -6 -150 -147 c-82 -81 -179 -166 -215 -190 -60 -39 -69 -41 -121 -38 -46 3 -69 12 -125 48 -88 57 -210 179 -302 303 -54 71 -79 97 -95 97 -12 0 -48 -15 -79 -33z"/>
+          </g>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Haut-Droite : CUILLÈRE EN BOIS DE MIEL INTERACTIVE (1 Carte, 2 Contact+FAQ, 3 Profil, 4 Panier) -->
+    <div class="header-right">
+      <div class="dipper-widget" id="dipper-widget">
+        <div class="honey-dipper" role="toolbar" aria-label="Menu interactif cuillère à miel : Carte, Contacts et FAQ, Espace Profil et Panier">
+          <!-- Corps unifié de la cuillère : boule du bout + manche continu passant DERRIÈRE les 4 anneaux -->
+          <svg class="dipper-shaft-svg" viewBox="0 0 260 40" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="dipperWoodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffd03b"/>
+                <stop offset="52%" stop-color="#eba800"/>
+                <stop offset="100%" stop-color="#c98400"/>
+              </linearGradient>
+            </defs>
+            <!-- Silhouette unique : pommeau rond fondu en douceur dans le manche qui traverse jusqu'au bout derrière les anneaux -->
+            <path
+              d="M 16 7
+                 C 22.5 7, 27 11.2, 32 14
+                 L 252 14
+                 C 256.5 14, 259 16.7, 259 20
+                 C 259 23.3, 256.5 26, 252 26
+                 L 32 26
+                 C 27 28.8, 22.5 33, 16 33
+                 C 8.5 33, 3 27.2, 3 20
+                 C 3 12.8, 8.5 7, 16 7 Z"
+              fill="url(#dipperWoodGrad)"
+            />
+            <!-- Reflet doux sur le dessus du manche unifié -->
+            <path
+              d="M 15 11.5 C 21 11.5, 25 14.2, 32 16 L 250 16"
+              fill="none"
+              stroke="rgba(255, 248, 212, 0.48)"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          <!-- Les 4 anneaux interactifs enfilés sur le manche -->
+          <div class="dipper-rings" id="dipper-rings">
+            <!-- Anneau 1 : La Map -->
+            <button type="button" class="dipper-ring" data-ring="1" aria-expanded="false" aria-label="Anneau 1 : La Carte des ruchers et de la miellerie">
+              <svg class="dipper-ring-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z"/>
+                <polygon points="12,7 14.5,8.5 14.5,11.5 12,13 9.5,11.5 9.5,8.5" fill="currentColor" fill-opacity="0.24"/>
+              </svg>
+              <span class="dipper-ring-label">Carte</span>
+            </button>
+
+            <!-- Anneau 2 : Contacts, Horaires & FAQ -->
+            <button type="button" class="dipper-ring" data-ring="2" aria-expanded="false" aria-label="Anneau 2 : Contacts, horaires et FAQ">
+              <svg class="dipper-ring-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span class="dipper-ring-label">Contact</span>
+            </button>
+
+            <!-- Anneau 3 : Espace Profil (Favoris, Commandes, Infos) + Goutte de miel -->
+            <button type="button" class="dipper-ring" data-ring="3" aria-expanded="false" aria-label="Anneau 3 : Espace Profil, favoris et historique de commandes">
+              <svg class="dipper-ring-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8.2" r="4"/>
+                <path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>
+              </svg>
+              <span class="dipper-ring-label">Profil</span>
+              <svg class="dipper-drip" viewBox="0 0 14 26" aria-hidden="true">
+                <path d="M5 0 C5 8, 2 14, 2 19 C2 22.8, 4.3 25, 7 25 C9.7 25, 12 22.8, 12 19 C12 14, 9 8, 9 0 Z" fill="#EBA800"/>
+                <circle cx="5.6" cy="18.5" r="1.4" fill="#FFE680" opacity="0.7"/>
+              </svg>
+            </button>
+
+            <!-- Anneau 4 : Mon Panier (tout en haut à droite!) -->
+            <button type="button" class="dipper-ring" data-ring="4" aria-expanded="false" aria-label="Anneau 4 : Mon Panier">
+              <span class="ring-cart-badge" id="cart-count-badge" hidden>0</span>
+              <svg class="dipper-ring-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 6h15l-1.5 9h-12z"/>
+                <path d="M6 6L4.5 3H2"/>
+                <circle cx="9.5" cy="19.5" r="1.4" fill="currentColor"/>
+                <circle cx="17.5" cy="19.5" r="1.4" fill="currentColor"/>
+              </svg>
+              <span class="dipper-ring-label">Panier</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Panneau déroulant ouvert au CLIC sur un anneau -->
+        <div class="dipper-popover" id="dipper-popover" role="region" aria-live="polite">
+          <div class="dipper-popover-card">
+            <div class="dipper-popover-header">
+              <div class="dipper-popover-title-wrap">
+                <span class="dipper-popover-badge" id="dipper-popover-badge"></span>
+                <h2 class="dipper-popover-title" id="dipper-popover-title">La Carte</h2>
+              </div>
+              <button type="button" class="dipper-popover-close" id="dipper-close-btn" aria-label="Fermer le panneau">×</button>
+            </div>
+            <div class="dipper-popover-tabs" role="tablist">
+              <button type="button" class="dipper-tab-btn" data-tab="1" role="tab">1. Carte</button>
+              <button type="button" class="dipper-tab-btn" data-tab="2" role="tab">2. Contact</button>
+              <button type="button" class="dipper-tab-btn" data-tab="3" role="tab">3. Profil</button>
+              <button type="button" class="dipper-tab-btn" data-tab="4" role="tab">4. Panier</button>
+            </div>
+            <div class="dipper-popover-body" id="dipper-popover-body"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- ========================================================================
+       NAVIGATION LATÉRALE GAUCHE (5 onglets propres sans petite abeille + pied)
+       ======================================================================== -->
+  <aside class="sidebar-nav" id="sidebar-nav" aria-label="Navigation principale BIZI">
+    <nav>
+      <ul class="nav-list">
+        <li class="nav-item">
+          <button type="button" class="nav-link is-active" data-page="boutique">
+            <span>Nos Miels</span>
+          </button>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-link" data-page="histoire">
+            <span>Notre Histoire</span>
+          </button>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-link" data-page="ruchers">
+            <span>Nos Ruchers</span>
+          </button>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-link" data-page="recettes">
+            <span>Recettes & Bienfaits</span>
+          </button>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="nav-link" data-page="coffrets">
+            <span>Coffrets & Cadeaux</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <footer class="sidebar-footer">
+      <strong>Miellerie BIZI • Valensole</strong>
+      <span>© 2026 • Apiculteur Récoltant</span>
+      <div class="sidebar-footer-links">
+        <span>Haute-Provence</span>
+        <span>•</span>
+        <span>100 % Naturel</span>
+      </div>
+    </footer>
+  </aside>
+
+  <!-- ========================================================================
+       CONTENU CENTRAL DYNAMIQUE
+       ======================================================================== -->
+  <main class="main-stage" id="main-stage"></main>
+
+  <!-- ========================================================================
+       MODALES & NOTIFICATIONS
+       ======================================================================== -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="product-modal" id="product-modal" role="dialog" aria-modal="true" aria-label="Fiche produit miel BIZI"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span>🍯</span>
+    <span id="toast-text"></span>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

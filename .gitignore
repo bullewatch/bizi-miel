@@ -1,0 +1,7 @@
+# Fichiers sources lourds non utilisés par le site web
+*.pdf
+FOND et assets.jpeg
+Logo complet.svg
+Logo partiel.svg
+.DS_Store
+Thumbs.db
